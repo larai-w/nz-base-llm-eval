@@ -20,8 +20,8 @@ Facts missed most often:
 | gpt-5.4-mini | profile name only | ethnicity | 54 |
 | gpt-5.4-mini | with a short extract | name | 33 |
 | gpt-5.4-mini | profile name only | sex_at_birth | 31 |
-| gpt-5.4-mini | profile name only | suburb | 30 |
 | gpt-5.4-mini | profile name only | citizen | 30 |
+| gpt-5.4-mini | profile name only | suburb | 30 |
 | gpt-5.4-mini | profile name only | domicile | 26 |
 | gpt-5.4-mini | profile name only | nhi | 22 |
 | gpt-5.4-mini | profile name only | dhb | 20 |
@@ -59,11 +59,11 @@ Facts missed most often:
 | gpt-5.4-mini | profile name only | ethnicity | 27 |
 | gpt-5.4-mini | with a short extract | name | 19 |
 | gpt-5.4-mini | profile name only | sex_at_birth | 16 |
-| gpt-5.4-mini | profile name only | suburb | 15 |
 | gpt-5.4-mini | profile name only | citizen | 15 |
+| gpt-5.4-mini | profile name only | suburb | 15 |
 | gpt-5.4-mini | profile name only | name | 13 |
-| gpt-5.4-mini | profile name only | nhi | 12 |
 | gpt-5.4-mini | profile name only | domicile | 12 |
+| gpt-5.4-mini | profile name only | nhi | 12 |
 | gpt-5.5 | profile name only | sex_at_birth | 11 |
 | gpt-5.5 | profile name only | citizen | 10 |
 
@@ -73,9 +73,9 @@ New Zealand URLs in the output that NZ Base 3.1.0 does not contain:
 |---|---|
 | `https://standards.digital.health.nz/ns/sex-at-birth-code` | 14 |
 | `https://standards.digital.health.nz/ns/nz-residency-status-code` | 12 |
+| `http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity` | 7 |
 | `https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship` | 7 |
 | `https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity` | 7 |
-| `http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity` | 7 |
 | `http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship` | 5 |
+| `http://hl7.org.nz/fhir/CodeSystem/sex-at-birth` | 4 |
 | `http://hl7.org.nz/fhir/StructureDefinition/ethnicity` | 4 |
-| `https://standards.digital.health.nz/ns/nz-citizenship-code` | 4 |
