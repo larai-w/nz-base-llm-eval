@@ -49,4 +49,8 @@ The tests take a correct record, break one thing at a time (swap day and month, 
 
 `data/` holds the prompts, all 360 model answers, the validator's messages and the list of canonical URLs found in the NZ Base 3.1.0 package (CC0).
 
+## License
+
+MIT, see [LICENSE](LICENSE). The list of canonical URLs comes from the NZ Base package, which HL7 New Zealand publishes under CC0-1.0. This is an independent project, not affiliated with HL7 New Zealand or Health New Zealand.
+
 *Built with AI assistance (Claude). The questions and decisions are the author's.*
