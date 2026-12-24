@@ -19,7 +19,7 @@ Second run, 20 synthetic patients per cell:
 | gpt-6.2-astra | 8 / 20 | **20 / 20** |
 | gpt-5.4-mini | 0 / 20 | 1 / 20 |
 
-- **A short extract did most of the work.** Five bullet points of canonical URLs took both larger models to 20 out of 20. For those two models it also cut the list price per record by 43% and 70%, because they generated fewer tokens. The small model got 120 of 121 New Zealand facts right with the extract, but left 19 of 20 names as one string.
+- **A short extract did most of the work.** Five bullet points of canonical URLs took both larger models to 20 out of 20. It also cut the list price per record, by 70% for gpt-5.5 and 43% for gpt-6.2-astra, because they generated fewer tokens. The small model got 120 of 121 New Zealand facts right with the extract, but left 19 of 20 names as one string.
 - **No validator errors does not mean the facts are right.** Over both runs, 82 records had no validator errors. In 20 of them at least one source fact was missing, incomplete or miscoded. Five of the 20 trace back to a gap in our first prompt; the other 15 do not.
 - **Validator errors do not mean the facts are wrong.** 155 records had every fact right, and 93 of those still had validator errors, 87 of them only for a missing `vital-signs` category on the weight.
 - **Models invent plausible code systems.** A common one was `https://standards.digital.health.nz/ns/nz-residency-status-code`. NZ Base 3.1.0 defines `nz-residency-code`. It appeared in 33 records, and all 33 times the validator gave a warning, not an error, because the binding is *preferred*. A pipeline that only stops on errors would let it through.
