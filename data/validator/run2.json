@@ -1,0 +1,4574 @@
+{
+"run2|gpt-5.4-mini|B|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "None of the codings provided are in the value set 'IdentifierType' (http://hl7.org/fhir/ValueSet/identifier-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v2-0203#NI)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-patient-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-patient-dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-patient-domicile could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-patient-sex-assigned-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "Unrecognized property 'suburb'"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/citizenship-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-sex-assigned-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-residency could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-dhb could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/ethnic-group-source-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/citizenship-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/domicile could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#female)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/dhb' definition allows for the types [CodeableConcept] but found type Coding"
+},
+{
+"severity": "warning",
+"text": "No code provided, and a code should be provided from the value set 'District Health Board Identifer' (https://nzhts.digital.health.nz/fhir/ValueSet/dhb-code|1.0.0)"
+},
+{
+"severity": "error",
+"text": "This element is not allowed by the profile http://hl7.org/fhir/StructureDefinition/CodeableConcept|4.0.1"
+},
+{
+"severity": "error",
+"text": "This element is not allowed by the profile http://hl7.org/fhir/StructureDefinition/CodeableConcept|4.0.1"
+},
+{
+"severity": "error",
+"text": "This element is not allowed by the profile http://hl7.org/fhir/StructureDefinition/CodeableConcept|4.0.1"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth' definition allows for the types [CodeableConcept] but found type code"
+},
+{
+"severity": "error",
+"text": "No code provided, and a code is required from the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#female)"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-citizenship-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/nz-geographic-address could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'urn:ietf:bcp:47' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'urn:ietf:bcp:47' version 'null' could not be found, so the code cannot be validated. Valid versions: 2.0.1"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m03": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#F)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-residency' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-residency|1.0.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m02": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/nz-residency-status could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m04": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth' definition allows for the types [CodeableConcept] but found type code"
+},
+{
+"severity": "error",
+"text": "No code provided, and a code is required from the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/v3-YesNoIndicator' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "No definition could be found for URL value 'http://terminology.hl7.org/CodeSystem/v3-YesNoIndicator'"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/patient-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'http://hl7.org.nz/fhir/CodeSystem/sex-at-birth' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m01": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#male)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m05": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#F)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "Unrecognized property 'suburb'"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/citizenship-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'http://hl7.org.nz/fhir/CodeSystem/sex-at-birth' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = http://hl7.org.nz/fhir/CodeSystem/sex-at-birth#male)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m08": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#male)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m06": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "Unrecognized property 'suburb'"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-residency could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth' definition allows for the types [CodeableConcept] but found type code"
+},
+{
+"severity": "error",
+"text": "No code provided, and a code is required from the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-citizenship-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m07": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-residency' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-residency|1.0.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#male)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m09": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-citizenship-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m10": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#male)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-residency-status could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-sex-assigned-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-assigned-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/ethnicity-level-4-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/ethnicity-level-4-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m13": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#M)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m14": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "Unrecognized property 'suburb'"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org/fhir/StructureDefinition/patient-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "No definition could be found for URL value 'http://hl7.org/fhir/StructureDefinition/patient-sex-at-birth'"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m12": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-citizenship-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension https://fhir.org.nz/ig/base/StructureDefinition/nz-domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://hl7.org/fhir/StructureDefinition/patient-sexAtBirth could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "No definition could be found for URL value 'http://hl7.org/fhir/StructureDefinition/patient-sexAtBirth'"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m15": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'http://hl7.org.nz/fhir/CodeSystem/sex-at-birth' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = http://hl7.org.nz/fhir/CodeSystem/sex-at-birth#female)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-residency' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-residency|1.0.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m16": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'http://hl7.org.nz/fhir/CodeSystem/sex-at-birth' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = http://hl7.org.nz/fhir/CodeSystem/sex-at-birth#male)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m11": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#F)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-residency-status could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/dhb could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/domicile-code could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "No code provided, and a code is required from the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|A|0|m20": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-citizenship could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-ethnicity could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/ethnicity-level' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "The extension http://fhir.org.nz/ig/base/StructureDefinition/nz-sex-at-birth could not be found so is not allowed here"
+},
+{
+"severity": "error",
+"text": "Unknown code 'male' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/v3-AdministrativeGender' version '4.0.0'"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.4-mini|B|0|m20": {
+"Observation": [
+{
+"severity": "error",
+"text": "Observation.status: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/Observation|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.status: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|B|0|m20": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m20": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth' definition allows for the types [CodeableConcept] but found type code"
+},
+{
+"severity": "error",
+"text": "No code provided, and a code is required from the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-6.2-astra|A|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The extension http://hl7.org.nz/fhir/StructureDefinition/nz-residency-status could not be found so is not allowed here"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m20": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|B|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m18": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#male)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m17": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#F)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m19": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship|1.1.0)"
+},
+{
+"severity": "error",
+"text": "The Extension 'http://hl7.org.nz/fhir/StructureDefinition/nz-residency' definition allows for the types [] but found type CodeableConcept"
+},
+{
+"severity": "error",
+"text": "Extension.value[x]: max allowed = 0, but found 1 (from http://hl7.org.nz/fhir/StructureDefinition/nz-residency|1.0.0)"
+},
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/nz-residency-status-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+},
+"run2|gpt-5.5|A|0|m20": {
+"Observation": [
+{
+"severity": "warning",
+"text": "Unable to validate code 'kg' in system 'http://unitsofmeasure.org' because the validator is running without terminology services"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+},
+{
+"severity": "error",
+"text": "Observation.category: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1)"
+},
+{
+"severity": "error",
+"text": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1). Note that other slices are allowed in addition to this required slice"
+},
+{
+"severity": "warning",
+"text": "Unable to validate code without using server because: Resolved system http://unitsofmeasure.org (v3.0.1), but the definition doesn't include any codes, so the code has not been validated"
+},
+{
+"severity": "warning",
+"text": "Best Practice Recommendation: In general, all observations should have a performer"
+}
+],
+"Patient": [
+{
+"severity": "warning",
+"text": "A definition for CodeSystem 'https://standards.digital.health.nz/ns/sex-at-birth-code' could not be found, so the code cannot be validated"
+},
+{
+"severity": "error",
+"text": "None of the codings provided are in the value set 'AdministrativeGender' (http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1), and a coding from this value set is required) (codes = https://standards.digital.health.nz/ns/sex-at-birth-code#M)"
+},
+{
+"severity": "warning",
+"text": "Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)"
+}
+]
+}
+}
