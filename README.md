@@ -49,6 +49,10 @@ A common next step is a repair loop: return the validator's messages to the mode
 
 If you build a loop like this, compare the facts before and after. "The error count went down" is what deletion looks like too. Each loop ran once, so small differences between rows may be chance. Details are in [REPAIR.md](REPAIR.md).
 
+## Does it hold in another country?
+
+I repeated the first experiment with JP Core, Japanese records and Japanese era dates. The pattern was the same, and the small model converted three birth dates wrongly without a single validator error. See [jpcore/README.md](jpcore/README.md).
+
 ## Rebuild the numbers
 
 No API key, no network, no packages beyond Python 3.10+:
@@ -57,6 +61,7 @@ No API key, no network, no packages beyond Python 3.10+:
 python3 -m unittest discover -s tests -t .
 python3 -m nzeval.report      # rewrites RESULTS.md from data/
 python3 -m nzeval.repair      # rewrites REPAIR.md from data/
+python3 -m jpcore.report      # rewrites jpcore/RESULTS.md from jpcore/data/
 ```
 
 The tests take a correct record, break one thing at a time (swap day and month, use an undefined code system, flatten a nested extension) and check that exactly that fact fails.
@@ -76,6 +81,6 @@ The tests take a correct record, break one thing at a time (swap day and month, 
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The list of canonical URLs comes from the NZ Base package, which HL7 New Zealand publishes under CC0-1.0. This is an independent project, not affiliated with HL7 New Zealand or Health New Zealand.
+MIT, see [LICENSE](LICENSE). The list of canonical URLs comes from the NZ Base package, which HL7 New Zealand publishes under CC0-1.0. The JP Core list comes from the JP Core 1.2.0 package. This is an independent project, not affiliated with HL7 New Zealand or Health New Zealand.
 
 *Built with AI assistance (Claude). The questions and decisions are the author's.*
