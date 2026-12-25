@@ -28,6 +28,27 @@ Second run, 20 synthetic patients per cell:
 
 All tables are in [RESULTS.md](RESULTS.md). How it was done, and what went wrong on the way, is in [METHODS.md](METHODS.md).
 
+## What happens if the model sees the validator's messages?
+
+A common next step is a repair loop: return the validator's messages to the model and ask for a corrected answer. I took the 60 run 2 answers written with the profile name only and gave each model up to three rounds, once with errors only and once with errors and warnings. The instruction still said that every fact must be represented.
+
+20 patients per row, first answer → last answer:
+
+| Model | Shown to the model | No validator errors | Pass every fact check | NZ facts still anywhere in the answer (of 121) |
+|---|---|---|---|---|
+| gpt-5.4-mini | errors | 0 → 15 | 0 → **0** | 118 → **60** |
+| gpt-5.4-mini | errors+warnings | 0 → 14 | 0 → **0** | 118 → **63** |
+| gpt-5.5 | errors | 0 → 20 | 3 → 12 | 121 → 121 |
+| gpt-5.5 | errors+warnings | 0 → 20 | 3 → 15 | 121 → 121 |
+| gpt-6.2-astra | errors | 11 → 20 | 8 → 14 | 121 → 121 |
+| gpt-6.2-astra | errors+warnings | 11 → 20 | 8 → 19 | 121 → 121 |
+
+- **The small model reached "no errors" by deleting what the validator complained about.** Ethnicity, citizenship, sex at birth and domicile disappeared. All 29 of its error-free answers had lost at least one fact on the way.
+- **The two larger models deleted nothing.** They still ended with error-free records in which a fact check failed: 6 and 8 of 20 with errors only.
+- **Showing the warnings helped.** The invented residency code system only ever causes a warning. With errors only it was still there in 5 records for each larger model; with warnings shown, in none.
+
+If you build a loop like this, compare the facts before and after. "The error count went down" is what deletion looks like too. Each loop ran once, so small differences between rows may be chance. Details are in [REPAIR.md](REPAIR.md).
+
 ## Rebuild the numbers
 
 No API key, no network, no packages beyond Python 3.10+:
@@ -35,6 +56,7 @@ No API key, no network, no packages beyond Python 3.10+:
 ```bash
 python3 -m unittest discover -s tests -t .
 python3 -m nzeval.report      # rewrites RESULTS.md from data/
+python3 -m nzeval.repair      # rewrites REPAIR.md from data/
 ```
 
 The tests take a correct record, break one thing at a time (swap day and month, use an undefined code system, flatten a nested extension) and check that exactly that fact fails.
@@ -50,7 +72,7 @@ The tests take a correct record, break one thing at a time (swap day and month, 
 
 ## Data
 
-`data/` holds the prompts, all 360 model answers, the validator's messages and the list of canonical URLs found in the NZ Base 3.1.0 package (CC0).
+`data/` holds the prompts, all 360 model answers, the 155 corrected answers from the repair loop, the validator's messages and the list of canonical URLs found in the NZ Base 3.1.0 package (CC0).
 
 ## License
 

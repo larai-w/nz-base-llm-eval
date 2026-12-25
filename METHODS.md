@@ -22,6 +22,14 @@ The scorer also does **not** look at: which patient the Observation refers to, t
 
 Two checks are stricter than the guide. A name must have family and given parts, although the prompt does not say so and `NzPatient` allows a single string. An address is read from the first `address` entry only.
 
+## The repair loop
+
+The plan was written before the first call: the starting answers, the two kinds of feedback, at most three rounds, the stopping rule, and the main count (records that pass every fact check in the last answer). Each round is a new request with the original instruction, the previous answer and the validator's messages, not a continued chat. A loop with errors only stops at zero errors. A loop with warnings also needs every "unknown code system" or "unknown extension" warning to be gone. No loop stopped for any other reason, and a test checks that.
+
+The count of facts "still anywhere in the answer" was **not** in the plan. It was added after two trial patients showed the small model deleting extensions. It is lenient on purpose: a fact counts as present if its code, its label or a recognisable extension name appears anywhere, even in the wrong place or code system. `nzeval/repair.py` has the exact rule.
+
+The validator is not told that it is looking at a corrected answer, and `meta.profile` is replaced in the same way as in the first experiment.
+
 ## A mistake in the first scorer
 
 The first version accepted `domicile-code` only directly on the Patient. NZ Base 3.1.0 also allows it on an address (the `NzAddress` profile). That marked a correct domicile code wrong in 49 answers, all in the condition without the extract. In 20 of them it was the only failed check. It made the larger models look worse than they were. It surfaced when the failures were compared one by one with the guide's own definitions. The numbers here use the corrected scorer, and a regression test covers it.
