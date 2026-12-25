@@ -82,7 +82,7 @@ def _extensions(node: dict, url: str) -> list[dict]:
 
 def _coded(node: dict, system: str, code: str) -> bool:
     codings = (node.get("valueCodeableConcept") or {}).get("coding") or []
-    return any(c.get("system") == system and c.get("code") == code for c in codings)
+    return any(isinstance(c, dict) and c.get("system") == system and c.get("code") == code for c in codings)
 
 
 def score(person: dict, patient: dict | None, observation: dict | None) -> dict[str, bool]:

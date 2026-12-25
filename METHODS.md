@@ -15,12 +15,16 @@ Repeats in run 1 use the same 20 people, so its 40 records per cell are not 40 i
 
 ## Checks
 
-- **Validator**: HL7 FHIR validator 7.0.10, FHIR 4.0.1, the NZ Base 3.1.0 package, no terminology server (`-tx n/a`). Patients were checked against `NzPatient` whether or not the model declared the profile. "No errors" means no `error` or `fatal` issue on either resource. Warnings are kept in `data/validator/`.
+- **Validator**: HL7 FHIR validator 7.0.10, FHIR 4.0.1, the NZ Base 3.1.0 package, no terminology server (`-tx n/a`). The two resources were taken out of the Bundle and checked separately, and `meta.profile` on the Patient was replaced with `NzPatient`, so a wrong or missing profile declaration does not show up here. "No errors" means no `error` or `fatal` issue on either resource. Warnings are kept in `data/validator/`.
 - **Scorer**: `nzeval/core.py`. One yes or no per fact in the source record. Facts that were not in the record are not scored, and extra facts are not penalised.
+
+The scorer also does **not** look at: which patient the Observation refers to, the LOINC code on the body weight, the system of the unit, a second Patient in the Bundle, or anything after the date in `effectiveDateTime`. In the 155 records that passed every fact check, the LOINC code and the unit system were right in all 155, and every Observation pointed to the Patient in its own Bundle. A test keeps it that way for the saved answers.
+
+Two checks are stricter than the guide. A name must have family and given parts, although the prompt does not say so and `NzPatient` allows a single string. An address is read from the first `address` entry only.
 
 ## A mistake in the first scorer
 
-The first version accepted `domicile-code` only directly on the Patient. NZ Base 3.1.0 also allows it on an address (the `NzAddress` profile). That marked 49 correct answers wrong, all in the condition without the extract, and made the larger models look worse than they were. It surfaced when the failures were compared one by one with the guide's own definitions. The numbers here use the corrected scorer, and a regression test covers it.
+The first version accepted `domicile-code` only directly on the Patient. NZ Base 3.1.0 also allows it on an address (the `NzAddress` profile). That marked a correct domicile code wrong in 49 answers, all in the condition without the extract. In 20 of them it was the only failed check. It made the larger models look worse than they were. It surfaced when the failures were compared one by one with the guide's own definitions. The numbers here use the corrected scorer, and a regression test covers it.
 
 ## To rerun the validator
 

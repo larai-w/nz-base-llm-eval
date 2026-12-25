@@ -119,6 +119,10 @@ class Mutations(unittest.TestCase):
         self.patient["address"][0]["extension"].append(extension)
         self.expect()
 
+    def test_null_coding_is_a_failed_fact_not_a_crash(self):
+        self.ext("dhb")["valueCodeableConcept"]["coding"] = [None]
+        self.expect("dhb")
+
     def test_weight_without_the_ucum_code(self):
         self.observation["valueQuantity"].pop("code")
         self.expect("weight")

@@ -109,8 +109,8 @@ def render() -> str:
     for run in RUNS:
         rows = evaluate(run)
         out += [f"## {notes[run]}", "",
-                "| Model | Prompt | Valid JSON | NZ facts right | Other facts right | Records with every fact right | "
-                "Validator: no errors | …of those, a fact is wrong | Every fact right, but validator errors | "
+                "| Model | Prompt | Valid JSON | NZ facts right | Other facts right | Records that pass every fact check | "
+                "Validator: no errors | …of those, a fact is wrong | Passes every fact check, but validator errors | "
                 "Records with an NZ URL that is not in NZ Base 3.1.0 | List price per record |",
                 "|---|---|---|---|---|---|---|---|---|---|---|"]
         for t in summarise(rows):
